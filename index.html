@@ -336,18 +336,16 @@
   </div>
 
   <script>
-    // ====== إعدادات Firebase الخاصة بمشروعك dahran-aljanoob ======
-    // استبدل القيم التالية بقيم مشروعك الفعلية من ملف index.html السابق إن لزم
+    // ====== إعدادات Firebase الخاصة بمشروع dahran-aljanoob ======
     const firebaseConfig = {
-      apiKey: "YOUR_API_KEY",
+      apiKey: "ضع_هنا_قيمة_apiKey",
       authDomain: "dahran-aljanoob.firebaseapp.com",
       databaseURL: "https://dahran-aljanoob-default-rtdb.firebaseio.com",
-      projectId: "dahran-aljanoob",
       storageBucket: "dahran-aljanoob.appspot.com",
-      messagingSenderId: "YOUR_SENDER_ID",
-      appId: "YOUR_APP_ID"
+      storageBucket
+      messagingSenderId: "ضع_هنا_قيمة_messagingSenderId",
+      appId: "ضع_هنا_قيمة_appId"
     };
-
     firebase.initializeApp(firebaseConfig);
     const auth = firebase.auth();
     const db = firebase.database();
